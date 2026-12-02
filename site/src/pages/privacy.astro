@@ -22,6 +22,11 @@ const updated = "4 September 2026";
       <h1>Privacy Policy</h1>
       <p class="muted">Last updated: {updated}</p>
 
+      <p class="applink">
+        This policy covers our website and our apps generally. Using the <strong>OneSitting</strong> app? It has its
+        own: read the <a href="/onesitting/privacy/">OneSitting Privacy Policy</a>.
+      </p>
+
       <p>
         This policy explains how {site.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information
         when you use our website at {site.domain} and our exam preparation applications
@@ -128,3 +133,13 @@ const updated = "4 September 2026";
     </div>
   </section>
 </Base>
+
+<style>
+  .applink {
+    background: var(--surface-2);
+    border-left: 4px solid var(--gold);
+    border-radius: 6px;
+    padding: 12px 18px;
+    margin: 20px 0 0;
+  }
+</style>
