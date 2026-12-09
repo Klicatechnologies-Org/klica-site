@@ -39,8 +39,8 @@ export const oneSitting = {
   // Cloudflare Worker (downloads-worker/) serving desktop installers from R2.
   downloadsApi: 'https://onesitting-downloads.austinemishael.workers.dev',
   // Fallbacks only: the download dialog reads the live version and size from the Worker's /info.
-  windowsVersion: '1.0.54',
-  windowsSizeBytes: 359088128,
+  windowsVersion: '1.0.56',
+  windowsSizeBytes: 359268352,
   macReady: false,
 } as const;
 
