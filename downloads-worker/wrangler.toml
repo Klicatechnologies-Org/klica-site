@@ -19,9 +19,9 @@ simple = { limit = 3, period = 60 }
 FIREBASE_PROJECT_ID = "onesitting-jamb"
 STATS_COLLECTION = "website_downloads_daily"
 # The current Windows build. To ship a new one: upload it (scripts/upload.mjs) and change these three.
-WINDOWS_KEY = "windows/OneSitting-1.0.57.msi"
-WINDOWS_VERSION = "1.0.57"
-WINDOWS_SHA256 = "9f13b6b0aee68ff212ef4d942f52bc5fe3592c35dfd93b15f9e648e364c6212b"
+WINDOWS_KEY = "windows/OneSitting-1.0.58.msi"
+WINDOWS_VERSION = "1.0.58"
+WINDOWS_SHA256 = "61f0b662afdb555e34721997f92aa701686e46632a8b306887ebb8e45b7f00d0"
 
 # Secrets (`wrangler secret put <NAME>`), never in this file:
 #   SA_EMAIL       Firestore service account email (same one the onesitting-entitlements Worker uses)
